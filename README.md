@@ -18,16 +18,13 @@ Desenvolvedor Full-Stack, Técnico de TI e criador de produtos digitais com expe
 
 - **[Programa de Faturação & Gestão Commercial]**: Sistema de gestão comercial com controlo de stocks, compras, vendas e emissão de faturas em PDF (PHP, MySQL/MSSQL).
 - **[PHC DLL & Web REST API]**: Integração em C# para consulta de faturas e artigos diretamente do ERP PHC.
-- **[ZPL Converter & Python Utils]**: Conversor de etiquetas ZPL para PNG e utilitários de validação de NIF e EAN-13.
-- **[Clássicos de Leitura]**: Plataforma e motor web de leitura de obras em domínio público e gamebooks interativos.
+- **[Projeto verificadores]**:Utilitários de validação de NIF e EAN-8,EAN-13;GTIN 14.
 
 ---
 
 ## 🌐 Os Meus Sites & Projetos Web
 
 * 📚 **[ClassicosDeLeitura.com](https://classicosdeleitura.com)** — Portal e repositório dedicado à literatura clássica e coleções de poesia em português.
-* 📖 **[gamebooks.classicosdeleitura.com](https://gamebooks.classicosdeleitura.com)** — Motores de *gamebooks* (livros-jogo interativos) desenvolvidos em PHP/SQLite, otimizados para navegadores móveis, com gestão de inventário e ficha de personagem.
-* 🕹️ **[games.classicosdeleitura.com](https://games.classicosdeleitura.com)** — Plataforma para alojamento e execução de jogos arcade e retro diretamente no navegador.
 
 ---
 
@@ -44,7 +41,7 @@ Desenvolvedor Full-Stack, Técnico de TI e criador de produtos digitais com expe
 ---
 
 ## 🔗 Onde Me Encontrar
-* **LinkedIn:** [Oscar Monteiro]([(https://www.linkedin.com/in/oscar-monteiro-15b359220/))
+* **LinkedIn:** [Oscar Monteiro](https://www.linkedin.com/in/oscar-monteiro-15b359220/)
 * **GitHub:** [@offm2](https://github.com/offm2)
 * **SourceForge:** [offm no SourceForge](https://sourceforge.net/u/offm/)
 * **itch.io:** [themostimportantperson.itch.io](https://themostimportantperson.itch.io/)
