@@ -8,7 +8,7 @@ Desenvolvedor Full-Stack, Técnico de TI e criador de produtos digitais com expe
 - **Linguagens:** Python, C#, PHP, C, SQL, JavaScript, HTML5/CSS3
 - **Frameworks & UI:** PyQt, Tkinter, Kivy, c#, WPF, Bootstrap
 - **Bases de Dados:** MySQL, MSSQL, SQLite
-- **APIs & Integrações:** REST Web APIs, Integradores ERP (PHC, Iportaldoc), ZPL
+- **APIs & Integrações:** REST Web APIs, Integradores ERP (PHC, Iportaldoc)
 - **Outros:** GitHub, Linux, Cloudflare, E-schooling
 - **Plataformas & Ferramentas**  Buildozer (Android), Git, Command Line Tools |
 
@@ -44,12 +44,12 @@ Desenvolvedor Full-Stack, Técnico de TI e criador de produtos digitais com expe
 ---
 
 ## 🔗 Onde Me Encontrar
-
+* **LinkedIn:** [Oscar Monteiro]([(https://www.linkedin.com/in/oscar-monteiro-15b359220/))
 * **GitHub:** [@offm2](https://github.com/offm2)
 * **SourceForge:** [offm no SourceForge](https://sourceforge.net/u/offm/)
 * **itch.io:** [themostimportantperson.itch.io](https://themostimportantperson.itch.io/)
 * **Outras Plataformas:** [Payhip]( https://payhip.com/MobileRetroG)
-* **Mais sobre mim:** [Sobre mim](https://classicosdeleitura.com/sobre.php)
+* **Mais sobre mim:** [+Sobre mim](https://classicosdeleitura.com/sobre.php)
 
 ---
 
